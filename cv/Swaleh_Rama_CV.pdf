@@ -1,0 +1,62 @@
+SWALEH RAMA
+Junior Data Analyst | Python · SQL · pandas · Statistical Testing · Looker Studio
+Phone: +254 791 519 981 | Email: rmswaleh1@gmail.com | Location: Kenya
+LinkedIn: linkedin.com/in/swaleh-rama-686b08454 | GitHub: github.com/Sr7Rama
+PROFESSIONAL SUMMARY
+Junior Data Analyst combining rigorous clinical diagnostic training with end-to-end technical fluency in Python,
+pandas, and SQL to clean, audit, and transform complex multi-table datasets into reproducible analytical
+warehouses. Experienced in applying statistical testing (hypothesis testing, OLS regression, and RFM
+segmentation) to separate true business drivers from random noise and quantify revenue and retention
+opportunities. Translates analytical findings into executive-ready visual stories and interactive Looker Studio
+dashboards that guide evidence-based decisions.
+CORE DATA ANALYSIS SKILLS
+Programming &
+Querying
+Python (NumPy, pandas, SciPy), SQL (SQLite — Joins, CTEs, Group By/Having, Window
+Functions)
+Statistical &
+Analytical
+Exploratory Data Analysis (EDA), Hypothesis Testing (Welch's t-test, Mann-Whitney U, ChiSquare), Linear Regression, RFM Customer Segmentation, Cohort & Funnel Analysis, KPI
+Design
+BI & Visualisation Looker Studio (Interactive Dashboards, Calculated Fields), Matplotlib, Seaborn, Excel / Google
+Sheets (PivotTables, XLOOKUP, SUMIFS), Executive Storytelling (SCR Framework)
+Data Engineering &
+Governance
+Six-Dimension Data Quality Audits, Automated Cleaning Pipelines, Outlier Detection (IQR), Data
+Privacy & Pseudonymisation (SHA-256 Hashing, Kenya Data Protection Act 2019), Git & GitHub
+DATA ANALYTICS PROJECTS
+Retail & E-Commerce Performance Capstone (Olist
+Marketplace)
+github.com/Sr7Rama/plp-capstone-A-swalehrama
+Built a reproducible Python, SQLite, and Looker Studio analytics pipeline across 113,390 e-commerce records
+(108,633 delivered items; BRL 15.22M GMV), identifying 22,454 At-Risk Big Spenders holding BRL 6.01M in
+dormant revenue and isolating 13.0%–13.7% late-delivery bottlenecks in Rio de Janeiro and Bahia.
+Validated payment basket differences using Welch's t-test and Mann-Whitney U (p < 0.001), demonstrating that
+credit card purchases generate an 18% higher mean item value than Boleto cash vouchers (BRL 145.60 vs. BRL
+123.81).
+Fintech Growth & Experimentation Analytics
+(PesaPap)
+github.com/Sr7Rama/plp-da-a7-pesapap-growthanalytics
+Engineered KPI scorecards, RFM customer cohorts, and chi-square A/B hypothesis tests in Python, pandas, and
+SQLite, pinpointing onboarding funnel drop-offs and quantifying conversion lifts to guide targeted user retention
+campaigns.
+Student Performance EDA & Duka Electronics Board
+Visual Report
+github.com/Sr7Rama/plp-da-a4-student-eda-andboard-report
+Analysed 1,200 student records using multivariate pivot tables and OLS linear regression in Python to target
+county remedial education funding, and built a mobile-first 5-panel board report and Looker Studio dashboard
+tracking KES 32.76M in H1 sales across 1,000 retail orders.
+Automated Data Wrangling & Cleaning
+Pipeline
+github.com/Sr7Rama/plp-da-a3-duka-sales-and-agentcleanup
+Developed reusable Python data-cleaning functions with audit logs and SQL joins to deduplicate records,
+standardise inconsistent text and date formats, flag IQR outliers, and cross-validate totals against Excel
+PivotTables
+EDUCATION & CERTIFICATION
+Power Learn Project (PLP) — Data Analysis Certification Programme 2026
+Applied Data Analytics, Python Programming, SQL Warehousing, Statistical Inference & BI Storytelling
+Completed an intensive end-to-end analytics curriculum covering reproducible Jupyter/Colab workflows, relational
+database querying, statistical hypothesis testing, privacy-by-design governance, and executive dashboarding.
+Bachelor of Medicine and Bachelor of Surgery (MBChB) 2022 – 2026
+Trained in evidence-based clinical reasoning, biostatistics, epidemiological study evaluation, and structured
+diagnostic problem-solving under high-stakes conditions.
