@@ -1,62 +1,155 @@
-SWALEH RAMA
-Junior Data Analyst | Python · SQL · pandas · Statistical Testing · Looker Studio
-Phone: +254 791 519 981 | Email: rmswaleh1@gmail.com | Location: Kenya
-LinkedIn: linkedin.com/in/swaleh-rama-686b08454 | GitHub: github.com/Sr7Rama
-PROFESSIONAL SUMMARY
-Junior Data Analyst combining rigorous clinical diagnostic training with end-to-end technical fluency in Python,
-pandas, and SQL to clean, audit, and transform complex multi-table datasets into reproducible analytical
-warehouses. Experienced in applying statistical testing (hypothesis testing, OLS regression, and RFM
-segmentation) to separate true business drivers from random noise and quantify revenue and retention
-opportunities. Translates analytical findings into executive-ready visual stories and interactive Looker Studio
-dashboards that guide evidence-based decisions.
-CORE DATA ANALYSIS SKILLS
-Programming &
-Querying
-Python (NumPy, pandas, SciPy), SQL (SQLite — Joins, CTEs, Group By/Having, Window
-Functions)
-Statistical &
-Analytical
-Exploratory Data Analysis (EDA), Hypothesis Testing (Welch's t-test, Mann-Whitney U, ChiSquare), Linear Regression, RFM Customer Segmentation, Cohort & Funnel Analysis, KPI
-Design
-BI & Visualisation Looker Studio (Interactive Dashboards, Calculated Fields), Matplotlib, Seaborn, Excel / Google
-Sheets (PivotTables, XLOOKUP, SUMIFS), Executive Storytelling (SCR Framework)
-Data Engineering &
-Governance
-Six-Dimension Data Quality Audits, Automated Cleaning Pipelines, Outlier Detection (IQR), Data
-Privacy & Pseudonymisation (SHA-256 Hashing, Kenya Data Protection Act 2019), Git & GitHub
-DATA ANALYTICS PROJECTS
-Retail & E-Commerce Performance Capstone (Olist
-Marketplace)
-github.com/Sr7Rama/plp-capstone-A-swalehrama
-Built a reproducible Python, SQLite, and Looker Studio analytics pipeline across 113,390 e-commerce records
-(108,633 delivered items; BRL 15.22M GMV), identifying 22,454 At-Risk Big Spenders holding BRL 6.01M in
-dormant revenue and isolating 13.0%–13.7% late-delivery bottlenecks in Rio de Janeiro and Bahia.
-Validated payment basket differences using Welch's t-test and Mann-Whitney U (p < 0.001), demonstrating that
-credit card purchases generate an 18% higher mean item value than Boleto cash vouchers (BRL 145.60 vs. BRL
-123.81).
-Fintech Growth & Experimentation Analytics
-(PesaPap)
-github.com/Sr7Rama/plp-da-a7-pesapap-growthanalytics
-Engineered KPI scorecards, RFM customer cohorts, and chi-square A/B hypothesis tests in Python, pandas, and
-SQLite, pinpointing onboarding funnel drop-offs and quantifying conversion lifts to guide targeted user retention
-campaigns.
-Student Performance EDA & Duka Electronics Board
-Visual Report
-github.com/Sr7Rama/plp-da-a4-student-eda-andboard-report
-Analysed 1,200 student records using multivariate pivot tables and OLS linear regression in Python to target
-county remedial education funding, and built a mobile-first 5-panel board report and Looker Studio dashboard
-tracking KES 32.76M in H1 sales across 1,000 retail orders.
-Automated Data Wrangling & Cleaning
-Pipeline
-github.com/Sr7Rama/plp-da-a3-duka-sales-and-agentcleanup
-Developed reusable Python data-cleaning functions with audit logs and SQL joins to deduplicate records,
-standardise inconsistent text and date formats, flag IQR outliers, and cross-validate totals against Excel
-PivotTables
-EDUCATION & CERTIFICATION
-Power Learn Project (PLP) — Data Analysis Certification Programme 2026
-Applied Data Analytics, Python Programming, SQL Warehousing, Statistical Inference & BI Storytelling
-Completed an intensive end-to-end analytics curriculum covering reproducible Jupyter/Colab workflows, relational
-database querying, statistical hypothesis testing, privacy-by-design governance, and executive dashboarding.
-Bachelor of Medicine and Bachelor of Surgery (MBChB) 2022 – 2026
-Trained in evidence-based clinical reasoning, biostatistics, epidemiological study evaluation, and structured
-diagnostic problem-solving under high-stakes conditions.
+%PDF-1.4
+%���� ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 8 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:rmswaleh1@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 86.53462 739.0701 180.1796 749.8701 ] /Subtype /Link /Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Sr7Rama)
+>> /Border [ 0 0 0 ] /Rect [ 92.51962 726.0701 177.0476 736.8701 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://linkedin.com/in/swaleh-rama-686b08454)
+>> /Border [ 0 0 0 ] /Rect [ 226.8986 726.0701 388.4576 736.8701 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Sr7Rama/plp-capstone-A-swaleh-rama)
+>> /Border [ 0 0 0 ] /Rect [ 366.8891 367.3188 544.252 378.8188 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Sr7Rama/plp-da-a7-pesapap-growth-analytics)
+>> /Border [ 0 0 0 ] /Rect [ 341.854 208.7322 544.252 220.2322 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 9 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Sr7Rama/plp-da-a4-student-eda-and-board-report)
+>> /Border [ 0 0 0 ] /Rect [ 328.2344 782.4826 544.252 793.9826 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Sr7Rama/plp-da-a3-duka-sales-and-agent-cleanup)
+>> /Border [ 0 0 0 ] /Rect [ 325.1613 664.796 544.252 676.296 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/Annots [ 11 0 R 12 0 R ] /Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+14 0 obj
+<<
+/PageMode /UseNone /Pages 16 0 R /Type /Catalog
+>>
+endobj
+15 0 obj
+<<
+/Author (Swaleh Rama) /CreationDate (D:20261208001155+03'00') /Creator (\(unspecified\)) /Keywords (Junior Data Analyst, Python, SQL, pandas, Statistical Testing, Looker Studio, Swaleh Rama) /ModDate (D:20261208001155+03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Junior Data Analyst Curriculum Vitae) /Title (Swaleh Rama - Junior Data Analyst CV) /Trapped /False
+>>
+endobj
+16 0 obj
+<<
+/Count 2 /Kids [ 10 0 R 13 0 R ] /Type /Pages
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3594
+>>
+stream
+Gau0E>BAQ1&UsJXfU'1lW<a._`QMs;.bh8h7#khM8U>"@!g=1LRKOH-[%j&\j#[5e8rD\3RJPPl^6$->Z'TCD?"%]g"`/[c-,B<jcE8j/&#OE`!=E3qKYd<AgWA_TCgJA8>WkS`&mu[]o'I595E7nA#;SM0;%gH;$n1gr?4m7DDgWC/T:d5fT5a"&jEc:=6/\FX:;R-+kQM"XH<ZF;R$b3!(%GmsNtIC,L1psbaYPC0!lh#]0_<-e/nuh<=r2;f?^N24*DHJ@e)-,(gTk'+q>ROq&]lJ0&9I?L2Vk!Q4)&n-.h/4,6%7m(8B[38-ck\oYnmDWk10PUYPDPfgIJgdQt+FE4RcTc9$^\N1\o`H%c5+5J(rj@p@,m]+2s_%Yrrtd+3'uj!U;PWIlu@R^%Ke**f]QN+`ootS-]Lg6ked*;Cn)f5@LqK$c*d/:@<n^*u3`P;6,J@BVmUZ8HDbi1uilQ@OT/>Pq^U.`l&J@n[>X-UGIphb1JXf)T<Ab2o6X(KuoXWZ+2X2*'/_8Yi9kRVMS?c^'"*/N\$HT'E%=SX?rm7RhtR,Z_BUV1Kk&ZpVd!IlNIhG-3t8U@_BHo-rQe-i-SZm;SFFMTs;RK__op3l\?8jcC&"g%n=mOM2Y,M^SL=[nOK&(m%<$K.-t`hXXM38)ETpAPf*mgnA1*:?>tRmE/_H\;&G#VI"L=pMkNAL52fO3#sjN4kJ]Wp2PFJ=^^ZAI`3D>\i.<XXg',NpS@9O7k&1q12Y'Au];rbYEc^uS5D7/AgY;`&O4Wb1`Y%KQ[#!=GGT$""bm^<3,M^H!\OqO;`@:.4ctm!Ir7BB6Ap'<:KP-BD9j$?[aXGatK0oX#MXl=<PLG]V6Aer4=tji*A;oSSR+)?m8[E.a70s+B8\1RKO<E\$6[!?]`_sgU4aUrF9PTto\V+,KpAAB>5'mO\9J:qebgF;$49J=,7<@V(W$tN/_"^t"2`L1^:pl/Ye`6)sb/sVOQt6`N*OAX\5d7r*DSYbWG%6%c&c6OX]a;O5HUWpl;OX$.5LcdUXC#We796>QTqF*,%O!'c3,([8F\'J$=ti]O(J()O$dWBiB]a"!:p_OR@s0<$(!MAbD`&u2?<TcJadu&71m(TLN:<&i(Ec^X/<.$UZ4_IL'iV?JEYn.u'9G&;<%0/=ZXJ6(gRb9U?;b["-9,Z>MH3+X9gQsk_F(Ga`X4KCSu>U_<,o_g751![X+G#b)O9N1UFt0B8:.'bBAD-.!TUaC4!"0gVR:^<84p064>Bj"!gGUjYH323CFVnjKk*S'*X%Un!kf]p<*`KjC7n?R1G3VfLnZ5K;J%QFPiRts*5)h#]u6^q'Y]B?]dR\5]EP`Lgl2PXfq7u3s/A6\@raAVaiBn0E,pW7;1O7X.W5N1/`1VZP\fD.Ok0sR5Y:>=M._:@3M[7F6]?=&,^pujnM*QAoA<:sR.'\thq_EM(in*,HUWB'*T"4LhEF06bZrCu\]%J0L0JpTEF.PZ#98DqG6$,obR@]_DA/QW@fSP7.<8#&dcB@9gt,MoP^Lldf_:N#p^pmu=OY9Vb/Fl*/8X<]74He[3\GHJ3:V>LI9m"0bW;B]EjY29BOVc).2sjOn%&sZ2!E+>KpcT;.4m(VQs<<$Zm<G@/4m[BIGBMeG;l-nGC:^fSoZV,W%M>9mllfjr!tc>p\ca(T<>fqQ17O1_c=r[ZWmA<_u=cp`r/[T]-'O>(d!jBQSc22ea2+M[djIZhO?N?RjF[beTIcn]^2Z:4fF#Ms/6)bJerp?$6b6AEk,K<R=\RSE7m0&HG;c;QHaWfdNVup?%I/-_KXt)E:/*Z0[8hp5.BCRd?);IBXh.uBC`/OP!]38HsI]8)5]G')5fm>GcOAoYAW<n<a(`b%W5:&/mO3dJ`"r434PtKVaYrh/pnYp^a2u3k<Es%jLp[OcYq_U^=YcX$J3nC)+;6*GAB/+A_o%HJ6D&IX*e3]jf8b*Ue#9"0/L+I[)eL%^b*r6+`tOA\hKi=5tKjd>F%mT`*BcOF7;>h"e<E:&:$QMZClpqbW7!B,kTUU#M"P.%.EUJINEV@F2#2R)"E6$[;DXS@KK;'RsqL+=_Db0L+>hfqCL^fcSKQ@,7Zue06tcV1Z1:RPY-k%XZG(nM+V[Lc0J-sJ!uKH$bR`uZJ_(tF2GXQQ`R"<j?mFgq\9e1)t'T7E%A6*+OUn9;s;h:Ph*5YCVDa]n@cG;(Q?MmS@PGa>&Z;AF$DS>)Uk4*5FZ>%Obkuh/[H4CXW!rL#s<p(U3.gXZ<St8GYST?Zdt;'pO1*JL%(\4KdDA[lWq[Glf7lA#1(8FdGUI-3&NqXf+35j^OM*4pdp'B2tUJ<;LTUm$f6J.D.qGkk$eCen_Ju:`UjE_ji8G52N#.-POa>/"g.]t\VLWKTFgik;e\%'eQeOi-$V#N`jV@i;]%J1U+E9;.?(3qRrZeQ$5]L9>&XhTc<\99#%VV.I&+>'84n@5!aZG4&-ne(ci;OX=%cjDe:=LVP1(S-$1`DpMbJ#!LF+Tc<Dbd@8opp!ClM-BU:2Z6Lp4jC.k8"b`@cDDh^cO")emqlnYX.CY5u]Q7hM9CXO'4U)oIE!=U)n<We9'.+CrG_<80/01%deK\#NJ]%`WtL:Y`'![<W838_:,sVG/l.8FWL/T)Jqp96Fj;I?AF&%=N_5A4?sU"4@U:8e0=W<<(`Tl$PTMOl:Spq]`1]^DN'SBNA1<1SZt%mn3qt;=D;cRU3NK9>a4a<<^ho`H0K`<Z<aJ/oBjA`8"TIG[^f?77^N*j.\iZ,MGR>EY89YA*#&4>dHGc3s1?%lCQU5cNAABdaud3WCJp\3D:pF1Xi$N6o0f^ka2plpjc]gLWlKF#"bF8Y73CSP]2^@[8S,2$m6cf21#RS+[qqTILIO?)0^fA[Zade+[#X1js0V=1X?H6O.sDVX(8Y!X,pQ&K@%3&S>M?ZRK-hE+J\FWE6=tYNNj7X=;RIXk1R0bD&AWD9kOObC,<J!a*?B4[S"NnHi+7#=D!Q!Np-eC*iXmQc0&&piJ%CiJ&u,cp"TB3&q=R.fl'Sem2P_*i$-dl9b*J@.kR511o$<X*L]Th1$tc)Al.#5>nBF>jHNS)+!UW5;r[tO>d/TA-.m/lTE.iaYQ8na3eAC[%qP^(68)`+q6U4lD6SR`31PnYC&ob\D8^Uh7%Gs/4=UVUJjQ![?K#;.pKSecWs/NI_/Ef*7;d_5Gg0EAV=\,_d94&2CFPkJ_GC4oX5"u^]&0p/"'&l"W_KJ%]_(<3n"JgEb.[UI&Vp.HEh<r!6r$/cWCZ.3p.e@e*S[m7/*ur7O/&ZHl*:1/2I4U/"5$#p3pkNQcm8<2IA2FoBEk:"$;<[c;B`#2-e3oS;$eNH<\q^rA*-Jj]p[r^G#f!6C/Z)TLX^M)('@W#ilA-+:O:7AeTaRlW#2]@iu0>.`=`<_4fQR$9T$t)o/S3no%!ZgA?=6jBhKLl^..j,dKTr5q7-2Q1\&8h[AM^4*Gt^.!E\FOeD.tbf%-tdKm8>",$?^LlE1?CF#ukKq?WcsJsg&O3D0\97nCJ@:u"%-@.WNf]Oi#b9k7"YIb)hLrZbuC=O)u5TqA!rp[+l*pEsqN5;hP=P5~>endstream
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2096
+>>
+stream
+Gau`SbBDW"'&Dk(C,6`=NW^$R;mWeNB?&b&[pl>K2r6f1M*qaR$inGthp2<Od;i^*dlf?;A;L;E\#Sl0-rPjD!ZF8G(>rX2BC@9G#4!kfKI!e9JZJJ)oAm,Rpk8mn%bD"k,a9'0ip[0u/d`Al@-S'?(Klt=5`.O4MZcRQM;e.M'9^5M6pXF:`8Z_A_FR98f`G>JPD$14jH>1]J+`l)52HrO646Coh84:,^a1mXb?GI#/Bd"X2b'%Fls'6b30%ocr<_&)o8$1P759YZVkKEh7UVmu^eSeD3;G]4#!nh,,g@P@ANT]MnV`OUqcL]`P`Uk.4Ph.\)t#[O&ck^TX]qH7W;5+n"q1HR$RA?&JgE[\Y@doi%DPUHe!95L<">4-[bA)nPmCI[cJ]5FlgHi=8M$F[8sC)D1cNr>Vs1D%p0>HdG1sGRR@`Q`P)Np.@3/`;TI)M2!>9$6`c<3dn:/OW0qm6@U^a0AaWf5dP16BF7jMANBat`V/""o)2>r8o\ij8ch"U<>PMNn2F.UVCOP_&V:K>Xu5)HgqJpRDQi0]2tI+#P&fJo0/3]?C/23!,<8F1?BM]j!MU_rqo@6nSj#A#a:(+9'R^':8QG;RY)>]I<`=@#23F>DW3V)&lULT=pt.3,VrK;CJkL#*/:6eb6]G2*Ak&3@)F%NO@s[(oZF5MrP-$AI8c_:kQi67WTSQ@%4sFk1P4E=5M`bB-9gC9cg=LZHaSWWHaZ5S%<gDffmt[p(DSKrr`SfWrn.cJ?3%kY>elo?P3R)^oj4g`?m4=:$S\X1mXiBJkridoSCfi)8iKKtPL:Yt8)\')#[KdQ=h1<`fBX<c<Z0\NsQh+e<g^TnLtX/`7ErHREtB]0S%OnNsd>EbK\8<c>@Z7g!(V6:8_/'6jl0nFGGFnf&eNGd[CZ0/4\sp>K4r#R17(@!QF5Bsb:onLAjF<sBZ]'""XbfGQN?DPX3Mk99fBL!^k0f4Uhs3Q_<l>dPNO*l0bi%$]/^1D%]`.tr"[pBaL,VpTc^Z6E%lUS%54/6rg1f^NhVD#>YS2H]2n1uL=1<@rXthS=F*FNY\*E%-o"IrQnuoHee=:`3F6Vu2e@,\:ud*I\pQX8\^:".+V1o%KRKl/DBmkbh2Y^@%m:Mb#Q\k[ikhT]-WJ*JJkTp)qm9<==LoYQBHjocA?s3N0IJ"+FVVD6HQM0,>U^COhHTidE*m86lb_\b^OQT<qGO*hgHNn"_AB)r#O`H>qg<`c+p97km$AQ1_`?b0Id`DmQ;R(."ls.k@^m<poJ#i"MBbg)pW5B<[Z6L?jo0TR/%T:o3%`A3Jgi.K&m:85;6!/b#2:AK>$(.8dt1T*4J!&:BPMU4OX.$W;4m6b8)o%:<h'H%*.dj.fXgjKJKq=K^NZEd>C5rqRpd".*)ulg+;s_sc3^V@-#%&IKuF@7&q.h]!h@#gkt::r6<H6PS\%O3\b:RPPS;nc+-%GbGS6?;194Yo];"r?XU<p@JuW'AGc2Dsd#'j+i1O=L_ilLS]Gb"#n;\Ju-keY]OhC?/@.$hS*+0\4B.c$OW+4#H0:Ok$LDK8#QZc_,ZAE,`@=%#:Zm5AYVOR?$kBM;F\dfH&a1mS9r.8750AG%e0(mP6.eKi]0lig!LM"7b<C(X\e[AB`0l-YgHmZR_d-d-`dt-QZ0(8B[BO2DrBUn<_f-t6g5&O^nkp1M8;@s7i?gC/*d`E/tDo)9)87j;<f/?DaajlUT;*ChQ21i]=gRQG,ZeF^k4Q>>H&_2$k194%riJWCr7jAk8ql3+LR8$a6,DY::g]n=WCUpP0_"IJ?JE@rn[3:<-pfnAneWi?r_/P3a`P*gqB8l1p.h2k],hVEQ8==e(VI9j\]e*443X!8S]-TCf"m,?fsU\,t^D(p`*'G<kYK[m,;jYiSq/Rpn*Ep/P)$pV]oX-"#>*F\#6iEQWoX903L?\#lDM[]9GVcU;)8?4]bC'?LAB]lX!SB^OM$>SZ'2_k+9KiS@6L5fg(Iud?U$/hToRSoZ1`."7/F0Xmh5lI!>`2$&:Spq[e26V0/Xg?14\A9(6"u*sF^#2\OlUeT0hqf;f6QQuqNBnU%W>C/p+0>^oIPR/@>>JqGQ~>endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000509 00000 n 
+0000000687 00000 n 
+0000000884 00000 n 
+0000001088 00000 n 
+0000001203 00000 n 
+0000001414 00000 n 
+0000001662 00000 n 
+0000001879 00000 n 
+0000002094 00000 n 
+0000002326 00000 n 
+0000002396 00000 n 
+0000002808 00000 n 
+0000002876 00000 n 
+0000006562 00000 n 
+trailer
+<<
+/ID 
+[<c8b4e3a678ca85afdfccac46b41ebe2d><c8b4e3a678ca85afdfccac46b41ebe2d>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 15 0 R
+/Root 14 0 R
+/Size 19
+>>
+startxref
+8750
+%%EOF
