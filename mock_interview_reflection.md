@@ -1,7 +1,7 @@
 # Mock Interview Reflection
 
 ## Session Details
-- **Interviewer:** [Peer / Mentor Name & Role, e.g., PLP Cohort Peer / Technical Mentor]
+- **Interviewer:** [ Bashir Sage & Senior Analyst,]
 - **Date & Duration:** December [DD], 2026 | 20 minutes (12 min technical & portfolio walk-through, 8 min behavioural STAR questions)
 - **Repositories Reviewed:** `plp-capstone-A-swaleh-rama`, `plp-da-a7-pesapap-growth-analytics`, `plp-da-a4-student-eda-and-board-report`
 
