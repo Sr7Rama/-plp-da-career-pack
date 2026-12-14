@@ -13,6 +13,6 @@
 ## Repository Contents
 - [`cv/Swaleh_Rama_CV.pdf`](cv/Swaleh_Rama_CV.pdf) — Updated CV featuring quantified Data Analytics Projects bullets.
 - [`interview_prep.md`](interview_prep.md) — Concise answers to five core technical questions and two STAR-method behavioural stories.
-- [`interview_prep.md.mp4`](interview_prep.md.mp4) — Interview preparation video.
+- [Download the interview preparation video](https://github.com/Sr7Rama/-plp-da-career-pack/raw/refs/heads/main/interview_prep.md.mp4).
 - [`mock_interview_reflection.md`](mock_interview_reflection.md) — Structured reflection and 14-day practice plan from a 20-minute mock interview.
-- [`mock_interview_reflection.md.mp4`](mock_interview_reflection.md.mp4) — Mock interview reflection video.
+- [Download the mock interview reflection video](https://github.com/Sr7Rama/-plp-da-career-pack/raw/refs/heads/main/mock_interview_reflection.md.mp4).
